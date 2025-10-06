@@ -1,0 +1,59 @@
+.profile {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  place-content: center;
+  flex-direction: column;
+  height: calc(100vh - 50px);
+}
+.card-profile {
+  width: 768px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  .column-1 {
+    flex: 1;
+  }
+  .column-2 {
+    flex: 2;
+  }
+}
+.picture-frame {
+  width: 350px; // Adjust the size of the circle
+  height: 350px; // Same as width to make it a perfect circle
+  border-radius: 50%; // Makes it circular
+  overflow: hidden; // Ensures the image doesn't overflow the circle
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2a9b6c;
+  background: linear-gradient(
+    45deg,
+    rgba(42, 155, 108, 1) 0%,
+    rgba(30, 144, 255, 1) 100%
+  );
+  img {
+    width: 100%; // Ensures the image fills the circle
+    height: 100%; // Ensures the image fills the circle
+    object-fit: cover; // Ensures the image is cropped to fit the circle
+  }
+}
+.card-profile-details {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  padding-inline: 1rem;
+  justify-content: center;
+  h1 {
+    margin-bottom: 0;
+  }
+  p {
+    margin-top: 0;
+  }
+}
+.profile-buttons {
+  button {
+    margin-right: 0.25rem;
+  }
+}
