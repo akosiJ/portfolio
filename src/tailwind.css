@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tailwindcss-primeui";
+
+/* Keep primeicons import so icons continue to work */
+@import "primeicons/primeicons.css";

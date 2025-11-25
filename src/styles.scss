@@ -1,5 +1,5 @@
-/* You can add global styles to this file, and also import other style files */
-@import "primeicons/primeicons.css";
+/* Application styles. Tailwind directives are compiled to src/tailwind-output.css */
+/* Keep this file for app-level global styles and small overrides */
 
 html {
   font-family: montserrat, "roboto", sans-serif;

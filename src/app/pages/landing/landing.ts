@@ -1,11 +1,10 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TopNavigation } from '../top-navigation/top-navigation';
-import { CardModule } from 'primeng/card';
 import { ButtonModule } from 'primeng/button';
 @Component({
   selector: 'app-landing',
-  imports: [TopNavigation, CardModule, ButtonModule],
+  imports: [TopNavigation, ButtonModule],
   templateUrl: './landing.html',
-  styleUrl: './landing.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Landing {}
